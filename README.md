@@ -1,5 +1,7 @@
 # EduPack Builder
 
+[![Tests](https://github.com/alvaroberrio23242-eng/EduPack-Builder/actions/workflows/tests.yml/badge.svg)](https://github.com/alvaroberrio23242-eng/EduPack-Builder/actions/workflows/tests.yml)
+
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-3.x-000000?logo=flask&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
